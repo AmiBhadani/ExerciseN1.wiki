@@ -1,6 +1,6 @@
 Welcome to the ExerciseN1 wiki!
 
 * [App Running](https://github.com/AmiBhadani/ExerciseN1/wiki/App-Running)
-* DataBase Console
+* [Database Console](https://github.com/AmiBhadani/ExerciseN1/wiki/Database-Console)
 * Getting started with Node.js
 
