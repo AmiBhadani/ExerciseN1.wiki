@@ -1,4 +1,11 @@
 
 In application I have used MongoDB Atlas.
-following is the screenshot of data in database table user in database console.
+
+Following is the screenshot of data in database table user in database console.
+
+![data in table](https://github.com/AmiBhadani/ExerciseN1/blob/main/Screenshots/database%20console.png)
+
+Screenshot of cluster in MongoDb Atlas.
+
+![cluster](https://github.com/AmiBhadani/ExerciseN1/blob/main/Screenshots/clusters.png)
 
