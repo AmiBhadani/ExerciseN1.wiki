@@ -10,7 +10,7 @@
 
 ![heroku cool run](https://github.com/AmiBhadani/ExerciseN1/blob/main/Screenshots/heroku%20cool%20run.png)
 
-_here is a list of dynos in Heroku._
+**_here is a list of dynos in Heroku._**
 
 ![heroku list](https://github.com/AmiBhadani/ExerciseN1/blob/main/Screenshots/heroku%20list.png)
 
